@@ -1,0 +1,52 @@
+{
+  "employee": {
+    "first_name": "Priya",
+    "last_name": "Sharma",
+    "display_name": "Priya Sharma",
+    "personal_email": "priya.sharma.personal@gmail.com",
+    "role": "Senior Backend Engineer",
+    "start_date": "2025-03-03",
+    "org_unit": "/Engineering",
+    "domain": "technova.io"
+  },
+  "email_groups": [
+    "engineering@technova.io",
+    "all-hands@technova.io",
+    "backend-team@technova.io"
+  ],
+  "jira": {
+    "workspace": "technova-workspace",
+    "role": "Developer",
+    "team": "Engineering",
+    "projects": {
+      "ENG-CORE": "Developer",
+      "INFRA": "Developer",
+      "ML-OPS": "Viewer"
+    }
+  },
+  "slack": {
+    "workspace": "technova-workspace",
+    "channels": [
+      "#engineering",
+      "#general",
+      "#backend-team"
+    ],
+    "welcome_channel": "#general"
+  },
+  "calendar": {
+    "team_leads": [
+      "Alex Chen",
+      "Rania Okafor",
+      "Sam Patel",
+      "Jin Wu"
+    ],
+    "window_start": "2025-03-03T00:00:00",
+    "window_end": "2025-03-07T23:59:59",
+    "preferred_times": [10, 14, 15]
+  },
+  "contacts": {
+    "manager_name": "Alex Chen",
+    "it_contact": "it@technova.io",
+    "hr_contact": "hr@technova.io"
+  }
+}

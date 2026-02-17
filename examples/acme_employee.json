@@ -1,0 +1,58 @@
+{
+  "employee": {
+    "first_name": "Jane",
+    "last_name": "Doe",
+    "display_name": "Jane Doe",
+    "personal_email": "jane.doe.personal@gmail.com",
+    "role": "Senior Backend Engineer",
+    "start_date": "2025-04-01",
+    "org_unit": "/Engineering",
+    "domain": "acmecorp.com"
+  },
+  "email_groups": [
+    "engineering@acmecorp.com",
+    "all-staff@acmecorp.com",
+    "backend-team@acmecorp.com"
+  ],
+  "jira": {
+    "workspace": "acme-workspace",
+    "role": "Developer",
+    "team": "Engineering",
+    "projects": {
+      "ENG-CORE": "Developer",
+      "INFRA": "Developer",
+      "ML-OPS": "Viewer"
+    }
+  },
+  "slack": {
+    "workspace": "acme-workspace",
+    "channels": [
+      "#engineering",
+      "#general",
+      "#backend-team"
+    ],
+    "welcome_channel": "#general"
+  },
+  "calendar": {
+    "team_leads": [
+      "Alice Smith",
+      "Bob Johnson",
+      "Carol White",
+      "David Brown"
+    ],
+    "team_leads_mapping": {
+      "Alice Smith": "alice.smith@acmecorp.com",
+      "Bob Johnson": "bob.johnson@acmecorp.com",
+      "Carol White": "carol.white@acmecorp.com",
+      "David Brown": "david.brown@acmecorp.com"
+    },
+    "window_start": "2025-04-01T00:00:00",
+    "window_end": "2025-04-05T23:59:59",
+    "preferred_times": [10, 14, 15]
+  },
+  "contacts": {
+    "manager_name": "Alice Smith",
+    "it_contact": "it@acmecorp.com",
+    "hr_contact": "hr@acmecorp.com"
+  }
+}

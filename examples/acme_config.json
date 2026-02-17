@@ -1,0 +1,23 @@
+{
+  "company_name": "Acme Corp",
+  "company_domain": "acmecorp.com",
+  "email_from_address": "onboarding@acmecorp.com",
+  "email_groups": [
+    "engineering@acmecorp.com",
+    "all-staff@acmecorp.com",
+    "backend-team@acmecorp.com"
+  ],
+  "jira_workspace": "acme-workspace",
+  "jira_default_team": "Engineering",
+  "slack_workspace": "acme-workspace",
+  "slack_channels": [
+    "#general",
+    "#engineering",
+    "#backend-team"
+  ],
+  "slack_welcome_channel": "#general",
+  "notion_base_url": "https://notion.acmecorp.com",
+  "culture_handbook_url": "https://notion.acmecorp.com/culture-handbook",
+  "it_contact": "it@acmecorp.com",
+  "hr_contact": "hr@acmecorp.com"
+}

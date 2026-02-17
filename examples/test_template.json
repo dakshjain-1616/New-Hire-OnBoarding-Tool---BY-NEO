@@ -1,0 +1,23 @@
+{
+  "company_name": "Your Company",
+  "company_domain": "company.com",
+  "email_from_address": "onboarding@company.com",
+  "email_groups": [
+    "engineering@company.com",
+    "all-hands@company.com",
+    "team-specific@company.com"
+  ],
+  "jira_workspace": "company-workspace",
+  "jira_default_team": "Engineering",
+  "slack_workspace": "company-workspace",
+  "slack_channels": [
+    "#general",
+    "#engineering",
+    "#team-specific"
+  ],
+  "slack_welcome_channel": "#general",
+  "notion_base_url": "https://notion.company.com",
+  "culture_handbook_url": "https://notion.company.com/culture-handbook",
+  "it_contact": "it@company.com",
+  "hr_contact": "hr@company.com"
+}
